@@ -1,0 +1,24 @@
+.page {
+  padding: var(--space-5) var(--space-3);
+  width: 100%;
+  max-width: var(--max-width-text);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.headline {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-h1);
+  font-weight: 600;
+  line-height: var(--line-height-headings);
+  color: var(--color-text);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.subtext {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-lead);
+  line-height: var(--line-height);
+  color: var(--color-text);
+  margin: 0;
+}

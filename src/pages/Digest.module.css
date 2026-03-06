@@ -1,0 +1,144 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sidebarTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 4px 0;
+}
+
+.sidebarNote {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.generateBtn {
+  margin-top: var(--space-1);
+}
+
+.tabList {
+  display: flex;
+}
+
+.tab {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.tabActive {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.toolbarBtn {
+  padding: 6px 14px;
+  font-size: 14px;
+  color: var(--color-text);
+  background: none;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.toolbarBtn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  background: var(--color-accent-subtle);
+}
+
+.digestContent {
+  max-width: 800px;
+}
+
+.digestHeader {
+  margin-bottom: var(--space-3);
+}
+
+.digestTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 4px 0;
+}
+
+.digestSubtext {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.jobList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: var(--space-3);
+}
+
+.badgeWrap {
+  display: inline-flex;
+}
+
+.footer {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-4) 0;
+  padding-top: var(--space-2);
+  border-top: var(--border-width) solid var(--border-color);
+}
+
+.updatesCard {
+  padding: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.updatesTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 var(--space-2) 0;
+  color: var(--color-text);
+}
+
+.updatesList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.updateItem {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+  border-bottom: var(--border-width) solid var(--border-color);
+  font-size: 14px;
+}
+
+.updateItem:last-child {
+  border-bottom: none;
+}
+
+.updateJob {
+  flex: 1;
+  min-width: 0;
+  color: var(--color-text);
+}
+
+.updateDate {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,73 @@
+/**
+ * Design system CSS custom properties.
+ * Light (default) and dark themes via [data-theme="dark"].
+ */
+
+:root {
+  /* Light theme — colors */
+  --color-bg: #f5f7ff;
+  --color-surface: #ffffff;
+  --color-bg-subtle: rgba(37, 99, 235, 0.06);
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-accent-subtle: rgba(37, 99, 235, 0.10);
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-applied: #0891b2;
+
+  /* Spacing — only this scale */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+
+  /* Typography */
+  --font-serif: "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-size-base: 16px;
+  --font-size-lead: 18px;
+  --font-size-h3: 24px;
+  --font-size-h2: 32px;
+  --font-size-h1: 48px;
+  --line-height: 1.65;
+  --line-height-headings: 1.2;
+  --max-width-text: 720px;
+
+  /* Borders */
+  --radius: 8px;
+  --radius-lg: 16px;
+  --border-width: 1px;
+  --border-color: rgba(17, 24, 39, 0.10);
+  --color-overlay: rgba(0, 0, 0, 0.4);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.12), 0 4px 16px rgba(0,0,0,0.08);
+
+  /* Motion */
+  --transition-duration: 175ms;
+  --transition-easing: ease-in-out;
+}
+
+[data-theme="dark"] {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-bg-subtle: rgba(99, 149, 255, 0.08);
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+  --color-accent: #3b82f6;
+  --color-accent-hover: #60a5fa;
+  --color-accent-subtle: rgba(59, 130, 246, 0.15);
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-applied: #22d3ee;
+  --border-color: rgba(241, 245, 249, 0.10);
+  --color-overlay: rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.35), 0 2px 6px rgba(0,0,0,0.2);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.4), 0 4px 16px rgba(0,0,0,0.25);
+}

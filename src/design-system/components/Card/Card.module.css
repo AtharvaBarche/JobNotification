@@ -1,0 +1,7 @@
+.card {
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  transition: border-color var(--transition-duration) var(--transition-easing);
+}

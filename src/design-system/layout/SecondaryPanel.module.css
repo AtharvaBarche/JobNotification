@@ -1,0 +1,6 @@
+.panel {
+  width: 30%;
+  min-width: 280px;
+  padding: 0 var(--space-4) var(--space-4);
+  border-left: var(--border-width) solid var(--border-color);
+}
